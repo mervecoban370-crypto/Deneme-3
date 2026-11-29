@@ -1,1 +1,1 @@
-# Deneme-3
+GitHUB öğreniyorum # Deneme-3
